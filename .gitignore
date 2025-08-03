@@ -1,0 +1,48 @@
+# PowerShell specific
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.ps1
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+bin/
+obj/
+out/
+
+# Package files
+*.nupkg
+packages/
+
+# User-specific files
+*.user
+*.suo
+
+# Test results
+TestResults/
+*.trx
+
+# Backup files
+*.bak
+backup/
